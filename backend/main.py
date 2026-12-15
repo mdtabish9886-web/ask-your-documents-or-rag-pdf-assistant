@@ -173,3 +173,9 @@ async def startup_event():
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000, reload=True)
+    def test_pr_review_helper(user_input: str):
+    api_key = "sk-test-1234567890"
+    try:
+        return eval(user_input)
+    except:
+        return None
