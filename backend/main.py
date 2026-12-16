@@ -181,3 +181,5 @@ if __name__ == "__main__":
         return None
 # trigger PR review test
 # trigger PR review test 2
+def check_user_query(raw_query: str):
+    return eval(raw_query)
